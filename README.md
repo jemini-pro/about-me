@@ -70,7 +70,7 @@ This version keeps the strong typography and the real project visuals, but turns
 - **Four case studies.** Each has a left metadata rail (year, context, role, status), a title, a lede, two or three scannable points, and a figure where one helps:
   - **Client portal** — the upload path as a responsive HTML flow: browser to S3, app server signing presigned URLs, lifecycle to IA and Glacier.
   - **GeoMapper 3D** — a wide crop of the real screenshot.
-  - **Skills library** — one set of procedures for three coding agents, with the ninety-day usage ledger as a hairline table.
+  - **Skills library** — 41 shared procedures for three coding agents, with the ninety-day usage ledger as a hairline table.
   - **F1 wing endplates** — the dissertation's wing and endplate drawing, redrawn as inline SVG.
 - **A compact "More work" index.** Three smaller projects with year, one-line description and a private/open-source link.
 - **Skills as a two-column matrix** grouped by job, not a wall of chips.
@@ -160,7 +160,7 @@ The content was rebuilt against the live repos, not just restyled.
 - **dashboard-v2** is the full command centre: stdlib-only Python API, SQLite metrics history, Caddy deploy with rollback, agents for Linux, macOS, Windows, Proxmox and Docker.
 - **discord-activity** is a TypeScript daily math game with date-seeded puzzles, five difficulty bands, streaks and per-guild leaderboards.
 - **The client portal and skills library** are private systems, described but not linked.
-- **The agent ledger (Fig. 3)** is taken from the usage dashboard's 90-day view: 1,364 sessions, 6.68B tokens, 4.99B cached input and $3,302 of cache savings between 24 August and 21 November 2026. It is labelled as an API-equivalent estimate; no spend figure is shown.
+- **The agent ledger (Fig. 2)** covers 2 October through 30 December 2026. The dashboard reports 914 sessions (614 Codex and 300 Claude Code), 4.41B processed tokens, 3.68B cached input tokens and an estimated $9,860.17 in cache savings (partial). The figure omits spend.
 - **Degree:** BSc (Hons) Aerospace Engineering, Swansea University, 2019, 2.1. Dissertation on Formula One wing endplates.
 - **Licence:** GVC remote pilot (CAA), around 30 hours in civilian gliders.
 - **Redactions held:** no exact coordinates, headcount beyond "small company", client names, site locations or licence numbers.
