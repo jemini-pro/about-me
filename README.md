@@ -136,7 +136,7 @@ Copy an `<li>` in `.more__list`. Keep the year, title, one-line description and 
 
 ### Update the agent ledger
 
-The ledger lives in the Skills library case. Each `.ledger__row` is a `<dt>` label with a `<small>` sub-line and a `<dd>` value. Update the three values and the "Ninety days to …" line together, or the figure will claim a window it no longer covers. Take the numbers from the usage dashboard's 90-day view; keep the API-equivalent caption.
+The ledger lives in the Skills library case. Each `.ledger__row` is a `<dt>` label with a `<small>` sub-line and a `<dd>` value. Update all four rows and the "Ninety days to …" line together, or the figure will claim a window it no longer covers. Take the numbers from the usage dashboard's 90-day view; keep the API-equivalent caption.
 
 ### Update Skills or Experience
 
@@ -160,7 +160,7 @@ The content was rebuilt against the live repos, not just restyled.
 - **dashboard-v2** is the full command centre: stdlib-only Python API, SQLite metrics history, Caddy deploy with rollback, agents for Linux, macOS, Windows, Proxmox and Docker.
 - **discord-activity** is a TypeScript daily math game with date-seeded puzzles, five difficulty bands, streaks and per-guild leaderboards.
 - **The client portal and skills library** are private systems, described but not linked.
-- **The agent ledger (Fig. 2)** covers 2 October through 30 December 2026. The dashboard reports 914 sessions (614 Codex and 300 Claude Code), 4.41B processed tokens, 3.68B cached input tokens and an estimated $9,860.17 in cache savings (partial). The figure omits spend.
+- **The agent ledger (Fig. 2)** covers 2 October through 30 December 2026. The dashboard reports 914 sessions (614 Codex and 300 Claude Code), 4.41B processed tokens, 3.68B cached input tokens and an estimated $9,860.17 in cache savings (partial). The $1,259.97 API estimate combines Codex ($944.72) and Claude Code ($315.25). Actual charges may differ.
 - **Degree:** BSc (Hons) Aerospace Engineering, Swansea University, 2019, 2.1. Dissertation on Formula One wing endplates.
 - **Licence:** GVC remote pilot (CAA), around 30 hours in civilian gliders.
 - **Redactions held:** no exact coordinates, headcount beyond "small company", client names, site locations or licence numbers.
