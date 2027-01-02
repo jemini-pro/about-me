@@ -449,9 +449,6 @@ h1, h2, h3, h4 {
   border: 1px solid var(--line);
   background: #0d0d0b;
 }
-
-.case__figure--drawing { max-width: 760px; color: var(--ink-2); }
-.case__figure--drawing svg { width: 100%; height: auto; }
 .case__link { margin-top: 16px; font-size: 13.5px; }
 .case__link a {
   color: var(--accent);

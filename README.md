@@ -74,7 +74,7 @@ This version keeps the strong typography and the real project visuals, but turns
   - **GeoMapper 3D** — described from the repo, with a link and no figure.
   - **Gym** — two real phone screenshots side by side: logging a set with the suggested load filled in, and twelve weeks of load on the same lift.
   - **Skills library** — 41 shared procedures for three coding agents, with the ninety-day usage ledger as a hairline table.
-  - **F1 wing endplates** — the dissertation's wing and endplate drawing, redrawn as inline SVG.
+  - **F1 wing endplates** — no figure; the case reads as text.
 - **A compact "More work" index.** Three smaller projects with year, one-line description and a private/open-source link.
 - **Skills as a two-column matrix** grouped by job, not a wall of chips.
 - **Experience as a dated list.** Role, independent software, degree, flying.
@@ -131,7 +131,7 @@ Keep the body first. The grid places the rail on the left on desktop and below t
 
 Copy a `<figure class="case__figure"> … </figure>`. Figure numbers are written by hand, so renumber the ones after it if you insert in the middle.
 
-Use `.case__figure--screens` with a `.screens` wrapper for phone screenshots (two 780 × 1688 captures sit side by side and stack below 512px), `.case__shot` for a 16:9 image crop, `.flow` for the upload diagram, and `.case__figure--drawing` for the technical drawing.
+Use `.case__figure--screens` with a `.screens` wrapper for phone screenshots (two 780 × 1688 captures sit side by side and stack below 512px), `.case__shot` for a 16:9 image crop, and `.flow` for the upload diagram.
 
 ### Add a project to "More work"
 
@@ -169,7 +169,7 @@ The content was rebuilt against the live repos, not just restyled.
 - **Licence:** GVC remote pilot (CAA), around 30 hours in civilian gliders.
 - **Redactions held:** no exact coordinates, headcount beyond "small company", client names, site locations or licence numbers.
 
-Nothing on the page is invented. The Gym case figures are real screenshots of the app and the agent ledger is from the usage dashboard; the hero flight plan, portal flow and F1 drawing are schematic, and captioned as such.
+Nothing on the page is invented. The Gym case figures are real screenshots of the app and the agent ledger is from the usage dashboard; the hero flight plan and portal flow are schematic, and captioned as such.
 
 ---
 
@@ -177,7 +177,7 @@ Nothing on the page is invented. The Gym case figures are real screenshots of th
 
 - Skip link; semantic landmarks; every section has an `aria-labelledby`.
 - Visible `:focus-visible` rings, never removed.
-- The hero plate, the F1 drawing and both Gym screenshots have alt text; the flow and ledger are real text, not images.
+- The hero plate and both Gym screenshots have alt text; the flow and ledger are real text, not images.
 - The theme toggle is a real button with `aria-pressed` and a state-dependent label.
 - Light and dark are both first-class; body text is ~10:1 on paper.
 - `prefers-reduced-motion` removes the remaining transitions.
@@ -185,7 +185,7 @@ Nothing on the page is invented. The Gym case figures are real screenshots of th
 ## Performance
 
 - One CSS file, one ~35-line JS file, no dependencies, no build.
-- Two raster assets, both Gym screenshots (96 KB and 102 KB at 780 × 1688); the hero plate and Fig. 4 are inline SVG, Fig. 1 is an HTML flow and Fig. 3 is a CSS ledger.
+- Two raster assets, both Gym screenshots (96 KB and 102 KB at 780 × 1688); the hero plate is inline SVG, Fig. 1 is an HTML flow and Fig. 3 is a CSS ledger.
 - Two font families with only the weights used.
 - No scroll listeners, no observers, no animation frames.
 
