@@ -433,6 +433,23 @@ h1, h2, h3, h4 {
   object-fit: cover;
   object-position: center 45%;
 }
+
+/* ---------- Phone screens ---------- */
+.case__figure--screens { max-width: 512px; }
+.screens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.screens img {
+  flex: 1 1 160px;
+  min-width: 0;
+  max-width: 248px;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #0d0d0b;
+}
+
 .case__figure--drawing { max-width: 760px; color: var(--ink-2); }
 .case__figure--drawing svg { width: 100%; height: auto; }
 .case__link { margin-top: 16px; font-size: 13.5px; }
